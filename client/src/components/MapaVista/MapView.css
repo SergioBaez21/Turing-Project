@@ -1,0 +1,29 @@
+/* 1. Filtro para volver el mapa azul */
+.leaflet-tile-container {
+  /* Este filtro cambia el tono a azul y sube el contraste */
+  filter: hue-rotate(205deg) brightness(0.7) contrast(1.5) saturate(1.8) invert(10%);
+}
+
+/* 2. Asegurar que el contenedor sea visible */
+.leaflet-container {
+  background: #0b0e14 !important;
+}
+
+/* 3. Tus estilos de Popup Dark que ya tenías */
+.leaflet-popup-dark .leaflet-popup-content-wrapper {
+  background: rgba(30, 32, 35, 0.92);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  color: #e2e2e6;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.leaflet-popup-dark .leaflet-popup-tip {
+  background: rgba(30, 32, 35, 0.92);
+}
+
+/* Ocultar atribución para diseño limpio */
+.leaflet-control-attribution {
+  display: none;
+}
